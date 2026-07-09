@@ -1,4 +1,4 @@
-# Real-Time Object Detection a
+# Real-Time Object Detection 
 
 ## Project Overview
 
